@@ -1,0 +1,626 @@
+name: Default
+closeRobloxHours: 0
+planterSettingsMigrated: true
+discord:
+    enabled: false
+    pings:
+        disconnectEnabled: false
+        reconnectErrorEnabled: false
+        unexpectedDeathEnabled: false
+        planterMissingEnabled: false
+join:
+    fallbackToPublicServer: true
+    preferredHiveSlot: 1
+    hiveClaimMethod: detect
+    reconnectAfterHours: 0
+window:
+    windowConfigId: ""
+    windowSize: full
+player: {}
+patterns:
+    defaults:
+        - config:
+            position: center
+            length: 1
+            width: 1
+            distance: 5
+            pitch: 3
+            backpackPercent: 95
+            seconds: 1200
+            walkReturn: true
+            gatherPattern: AI Gather
+            settings: []
+          field: pinetree
+        - config:
+            position: bottom-left
+            length: 6
+            width: 6
+            distance: 3
+            alignment: 15
+            repetitions: 4
+            yaw: 4
+            invertLR: true
+            gatherPattern: CornerXSnake
+            settings: []
+          field: rose
+        - config:
+            position: top-right
+            length: 6
+            width: 6
+            alignment: 15
+            repetitions: 4
+            invertLR: true
+            gatherPattern: CornerXSnake
+            settings: []
+          field: coconut
+        - config:
+            position: center
+            length: 1
+            width: 1
+            yaw: 6
+            walkReturn: true
+            gatherPattern: Bamboo
+            settings: []
+          field: bamboo
+        - config:
+            position: center
+            length: 8
+            width: 2
+            yaw: 6
+            driftComp: true
+            gatherPattern: e_lol
+            settings: []
+          field: stump
+        - config:
+            position: center
+            length: 8
+            width: 2
+            distance: 3
+            driftComp: true
+            gatherPattern: e_lol
+            settings: []
+          field: cactus
+        - config:
+            position: bottom-right
+            length: 6
+            width: 6
+            distance: 3
+            alignment: 15
+            repetitions: 4
+            yaw: 4
+            gatherPattern: CornerXSnake
+            settings: []
+          field: mushroom
+        - config:
+            position: bottom-left
+            length: 6
+            width: 6
+            distance: 3
+            alignment: 25
+            repetitions: 4
+            yaw: 6
+            zoom: 3
+            gatherPattern: CornerXSnake
+            settings: []
+          field: dandelion
+        - config:
+            position: bottom-left
+            length: 6
+            width: 6
+            distance: 3
+            alignment: 15
+            repetitions: 4
+            yaw: 6
+            gatherPattern: CornerXSnake
+            settings: []
+          field: pumpkin
+        - config:
+            position: center
+            length: 8
+            width: 2
+            yaw: 2
+            zoom: 4
+            invertLR: true
+            driftComp: true
+            gatherPattern: e_lol
+            settings: []
+          field: mountain
+        - config:
+            position: center
+            length: 8
+            width: 2
+            distance: 3
+            driftComp: true
+            gatherPattern: e_lol
+            settings: []
+          field: clover
+        - config:
+            position: bottom-right
+            length: 6
+            width: 6
+            distance: 3
+            alignment: 15
+            repetitions: 4
+            yaw: 4
+            gatherPattern: CornerXSnake
+            settings: []
+          field: spider
+        - config:
+            position: bottom-right
+            length: 6
+            width: 6
+            distance: 3
+            alignment: 15
+            repetitions: 4
+            yaw: 4
+            gatherPattern: CornerXSnake
+            settings: []
+          field: strawberry
+        - config:
+            position: bottom-right
+            length: 6
+            width: 6
+            distance: 3
+            alignment: 15
+            repetitions: 4
+            yaw: 4
+            gatherPattern: CornerXSnake
+            settings: []
+          field: pineapple
+        - config:
+            position: bottom-right
+            length: 6
+            width: 6
+            alignment: 15
+            repetitions: 4
+            yaw: 4
+            gatherPattern: CornerXSnake
+            settings: []
+          field: pepper
+        - config:
+            position: center
+            length: 8
+            width: 2
+            distance: 4
+            yaw: 2
+            driftComp: true
+            gatherPattern: e_lol
+            settings: []
+          field: sunflower
+        - config:
+            position: center
+            length: 1
+            width: 1
+            yaw: 6
+            walkReturn: true
+            gatherPattern: BlueFlower
+            settings: []
+          field: blueflower
+    active:
+        - config:
+            position: center
+            length: 1
+            width: 1
+            distance: 5
+            pitch: 3
+            backpackPercent: 95
+            seconds: 1200
+            walkReturn: true
+            gatherPattern: AI Gather
+            settings: []
+          id: pinetree-1
+          field: pinetree
+          order: 1
+    alignmentLevel: low
+dispensers:
+    blueberry: true
+    strawberry: true
+    coconut: false
+    treat: false
+    honey: false
+    wealthClock: true
+    antPass: true
+    roboPass: false
+    royalJelly: false
+    glue: true
+    honeystorm:
+        enabled: false
+        gatherTokens: false
+    stickerPrinter:
+        enabled: false
+        eggType: basic
+    beesmas:
+        stockings: false
+        honeyWreath: false
+        beesmasFeast: false
+        gingerbreadHouse: false
+        snowMachine: false
+        candles: false
+        samovar: false
+        lidArt: false
+    memoryMatch:
+        disabledLoot: []
+        highPriorityLoot: []
+        basic:
+            enabled: true
+            disabledLoot: []
+        mega:
+            enabled: true
+            disabledLoot: []
+        extreme:
+            enabled: true
+            disabledLoot: []
+        winter:
+            enabled: false
+            disabledLoot: []
+routing:
+    tasks: []
+    taskGroups: []
+    disableCannon: false
+    disableGlider: false
+    safePaths: false
+    alignmentStuds: 0
+    resetPenalty: 1
+    maxTaskRetries: 5
+    returnRecovery: true
+convert:
+    convertBalloon: false
+    minMinutes: 0
+    maxMinutes: 30
+    minBackpackPercent: 0
+    maxBackpackPercent: 80
+    minBlessing: 0
+    finishAfterRefresh: true
+gather:
+    ai:
+        tokens: []
+        maxFPS: 30
+        disableDownscaling: true
+        windowSize: 1366x768
+        lootMode: true
+        ecoMode: false
+        hiveColor: blue
+        ultraMode: false
+        showOverlay: true
+        overlayBackend: ulw
+        redAI:
+            collectFlames: true
+            convertFlames: true
+            collectDupedTokens: true
+            collectPreciseMarks: true
+        movementProfile:
+            enabled: true
+            path: C:\Users\brogt\AppData\Roaming\RevolutionMacro\profiles\Default.movement.json
+        debugMode: true
+    disableGathering: false
+    useDipper: true
+    inactiveHoneyTimeout: 10
+    fullBackpackTimeout: 5
+    fastPineReturnPath: false
+    sprinklerSpacing: 12
+quest:
+    polarBear:
+        enabled: false
+        priority: 1
+        interrupt: true
+        useGumdrops: false
+        skipQuests: []
+    blackBear:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+        skipQuests: []
+    brownBear:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+        skipQuests: []
+    rileyBee:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+        skipQuests: []
+        buyAntPass: false
+        rageTokenAnt: false
+    buckoBee:
+        enabled: false
+        priority: 999999999990
+        interrupt: true
+        useGumdrops: true
+        skipQuests: []
+        buyAntPass: true
+        rageTokenAnt: false
+    mainline:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+        onett: false
+        blackBear: false
+        motherBear: false
+        pandaBear: false
+        spiritBear: true
+vicHop:
+    enabled: false
+    role: main
+    serverHop: true
+    claimHive: false
+    hopTimeout: 30
+    skipSpider: false
+    skipPepper: false
+    joinNewBattle: true
+    joinInProgressBattle: true
+    vicMinHealthPercent: 0.2
+    joinEmptyServers: false
+    rejoinAfterHours: 2
+mondoHop:
+    enabled: false
+    role: main
+    lootSeconds: 30
+    lootAI: false
+    lootPriority: []
+rbcGather:
+    enabled: false
+    role: main
+    redPollenField: mushroom
+    bluePollenField: blueflower
+    whitePollenField: dandelion
+    anyPollenField: mushroom
+    fieldNavigationMode: hard-easy
+    switchThreshold: 80
+    altRejoinOnDeath: false
+    altResetDisabled: false
+    detectQuestAfterRound: 5
+    maxAltsOnField: 2
+buff:
+    consumables: []
+    mondo:
+        enabled: true
+        buffTime: 60
+        kill: false
+        useAI: true
+        interrupt: false
+    stickerStack:
+        enabled: false
+        useTickets: true
+        useStickers: false
+        interrupt: false
+        stackTime: 4200
+        autoDetect: true
+    tadSync:
+        enabled: false
+        role: main
+        usePineAltPattern: true
+        useBambooAltPattern: true
+        useBlueFlowerAltPattern: true
+        returnField: pinetree
+        resetToField: false
+        glitterExtension: false
+        glitterFields: []
+        glitterLeadSeconds: 70
+        glitterHold: false
+    hqBooster:
+        redBooster: false
+        blueBooster: true
+        mountainBooster: false
+        gatherBoostedField: false
+        staggerBoosts: false
+        restrictedFields: []
+    windShrine:
+        enabled: false
+        item: Ant Pass
+        quantity: 1
+    autoFieldBoost:
+        enabled: true
+        useDice: false
+        useGlitter: false
+        useBooster: true
+        diceLimit: 0
+        glitterLimit: 0
+        enableBoostLimit: false
+        boostTotalLimit: 0
+        boostEvery: 750
+alt: {}
+macro:
+    keyDelay: 50
+    loadTimeout: 30
+    beesmasForceEnabled: false
+    includeTextInHourlyEmbed: true
+    discordRichPresenceEnabled: true
+    disableItemTracking: false
+    reportTheme: midnight
+kill:
+    monsterRespawnPercent: 0
+    disableAILootCollection: false
+    disabledLootGroups: []
+    bugRun:
+        ladybug:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        rhinoBeetle:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        spider:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        mantis:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        scorpion:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        werewolf:
+            loot: true
+            minTime: 0
+            enabledFields: []
+    stumpSnail:
+        enabled: false
+        kill: true
+        requireBabyLove: true
+        aiBattle: true
+        targetHealth: 30000000
+        maxKillTimeSeconds: 1800
+        amuletOption: ignore
+planter:
+    disabled: false
+    gatherLoot: true
+    convertOnFullBagHarvest: true
+    searchMissingPlanters: false
+    pathfindWhenPlanting: false
+    resetWhenHarvesting: false
+    useTimeAsCursor: false
+    autoPlanters:
+        enabled: true
+        harvestAutomatically: true
+        harvestAfterHours: 2
+        harvestMinHours: 2
+        harvestFullyGrown: false
+        maxPlanters: 3
+        nearCapStartHours: 22.5
+        nearCapPenaltyWeight: 0.25
+        maxSlotsPerNectarEarly: 2
+        gatherFieldNectarSipping: false
+        gatherFieldNectarRequire: false
+        gatherInPlanterField: false
+        onlyGatherInPlanterField: false
+        lootSchedules:
+            enabled: false
+            selectedCombos: []
+            policy: always
+            itemPriority: []
+            comboPriorities: []
+        algorithm: legacy
+        fields:
+            - field: Sunflower
+              disabled: false
+              disabledPlanters: []
+            - field: Mushroom
+              disabled: false
+              disabledPlanters: []
+            - field: Dandelion
+              disabled: false
+              disabledPlanters: []
+            - field: Blue Flower
+              disabled: false
+              disabledPlanters: []
+            - field: Clover
+              disabled: false
+              disabledPlanters: []
+            - field: Strawberry
+              disabled: false
+              disabledPlanters: []
+            - field: Spider
+              disabled: false
+              disabledPlanters: []
+            - field: Bamboo
+              disabled: false
+              disabledPlanters: []
+            - field: Pineapple
+              disabled: false
+              disabledPlanters: []
+            - field: Stump
+              disabled: false
+              disabledPlanters: []
+            - field: Pine Tree
+              disabled: false
+              disabledPlanters: []
+            - field: Pumpkin
+              disabled: false
+              disabledPlanters: []
+            - field: Cactus
+              disabled: false
+              disabledPlanters: []
+            - field: Rose
+              disabled: false
+              disabledPlanters: []
+            - field: Mountain Top
+              disabled: false
+              disabledPlanters: []
+            - field: Coconut
+              disabled: false
+              disabledPlanters: []
+            - field: Pepper Patch
+              disabled: false
+              disabledPlanters: []
+        planters:
+            - planter: Plastic Planter
+              disabled: false
+              disabledFields: []
+            - planter: Candy Planter
+              disabled: false
+              disabledFields: []
+            - planter: Blue Clay Planter
+              disabled: false
+              disabledFields:
+                - Pepper Patch
+                - Coconut
+                - Mountain Top
+                - Rose
+                - Cactus
+                - Pumpkin
+                - Stump
+                - Bamboo
+                - Pineapple
+                - Spider
+                - Strawberry
+                - Blue Flower
+                - Clover
+                - Dandelion
+                - Sunflower
+                - Mushroom
+            - planter: Red Clay Planter
+              disabled: false
+              disabledFields: []
+            - planter: Tacky Planter
+              disabled: false
+              disabledFields: []
+            - planter: Pesticide Planter
+              disabled: false
+              disabledFields: []
+            - planter: Petal Planter
+              disabled: true
+              disabledFields: []
+            - planter: Hydroponic Planter
+              disabled: true
+              disabledFields: []
+            - planter: Heat-Treated Planter
+              disabled: true
+              disabledFields: []
+            - planter: Planter Of Plenty
+              disabled: true
+              disabledFields: []
+            - planter: Paper Planter
+              disabled: true
+              disabledFields: []
+            - planter: Ticket Planter
+              disabled: true
+              disabledFields: []
+        nectars:
+            - type: Comforting
+              target: 0.8
+              priority: 1
+            - type: Invigorating
+              target: 0.8
+              priority: 1
+            - type: Motivating
+              target: 0.8
+              priority: 1
+            - type: Refreshing
+              target: 0.8
+              priority: 1
+            - type: Satisfying
+              target: 0.8
+              priority: 1
+    manualTimeline:
+        saved: true
+        cycle1: []
+        cycle2: []
+        cycle3: []
